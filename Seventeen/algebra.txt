@@ -1,0 +1,57 @@
+terminal words [('C8', 21), ('K4', 2), ('O4', 32), ('O5', 8), ('T3', 1432)]
+O4 3 representatives
+O4 c5f3ea0973d2 6 nonzero monomial
+O4 583999daa5ab 16 extra triple (0, 1, 3)
+O4 f636bf0eeec6 10 nonzero required determinant (2, 11, 13)
+O5 1 representatives
+O5 33f4017280cc 8 nonzero required determinant (3, 5, 16)
+T3 48 representatives
+T3 78f941a5e43b 28 zero vector
+T3 5ec5eba71aec 36 extra triple (0, 1, 3)
+T3 ca111f83f82d 20 extra triple (0, 1, 2)
+T3 8ee88b20673f 28 extra triple (0, 4, 12)
+T3 3df450b30e66 36 zero vector
+T3 97f769c6309f 36 extra triple (0, 1, 3)
+T3 9c69c430bbe1 36 extra triple (0, 1, 4)
+T3 f3ee56d9f1e6 20 nonzero monomial
+T3 cab2cd38373f 36 extra triple (0, 1, 3)
+T3 5725e9096c22 40 extra triple (0, 1, 2)
+T3 cdf52366c35f 40 extra triple (0, 2, 14)
+T3 9bdee566b9d3 32 extra triple (0, 1, 5)
+T3 5f3e2b0888cf 32 extra triple (0, 1, 3)
+T3 d84af601d5a0 40 extra triple (0, 1, 3)
+T3 426d18a9a9c5 40 extra triple (0, 1, 3)
+T3 8c4f68403b61 40 extra triple (0, 1, 3)
+T3 070c5d2e3581 40 extra triple (0, 1, 2)
+T3 dc1f4d7f6741 24 extra triple (0, 1, 2)
+T3 ff186ec9a2c9 22 extra triple (0, 1, 7)
+T3 f24b2b1207c5 22 extra triple (0, 1, 9)
+T3 1c35559dad53 24 extra triple (0, 1, 2)
+T3 b81152ac937e 24 extra triple (0, 1, 2)
+T3 afc6868d2f1c 24 extra triple (0, 1, 3)
+T3 e1ad911556b8 26 extra triple (0, 2, 12)
+T3 ac7977a0069c 52 extra triple (0, 3, 10)
+T3 e1da6365a4d9 24 extra triple (0, 1, 2)
+T3 090c1acb2ad5 30 extra triple (2, 4, 9)
+T3 b868be8efb27 48 extra triple (0, 1, 2)
+T3 98389d627fe0 24 extra triple (1, 3, 15)
+T3 85025893f2c7 24 extra triple (0, 1, 3)
+T3 d064ac17d37f 24 extra triple (0, 1, 3)
+T3 2027418ab40f 16 extra triple (0, 1, 2)
+T3 0bf0f53a572c 16 extra triple (0, 1, 6)
+T3 b11a3df8af54 24 extra triple (0, 1, 7)
+T3 6ae659387907 24 extra triple (0, 1, 6)
+T3 d84d07135e06 24 extra triple (0, 1, 5)
+T3 2d405d4cabe2 24 extra triple (0, 1, 9)
+T3 705130561b1a 24 extra triple (0, 8, 14)
+T3 d0c9e3f1013b 24 nonzero monomial
+T3 34bcb86413b6 24 extra triple (0, 1, 7)
+T3 e97dc0a5cd69 16 extra triple (0, 1, 2)
+T3 66b47daeae6e 24 extra triple (0, 1, 3)
+T3 598506c358da 24 extra triple (0, 1, 2)
+T3 54c91abcc3ce 24 extra triple (0, 1, 3)
+T3 03bea37da717 24 extra triple (0, 1, 7)
+T3 1a29da5ecc55 48 extra triple (0, 1, 3)
+T3 f4c6c6833b0f 48 extra triple (0, 1, 3)
+T3 655e9dd33e25 52 extra triple (0, 1, 2)
+Every candidate contradicted by exact arithmetic.

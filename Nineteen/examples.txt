@@ -1,0 +1,6 @@
+15 31 three-point lines, cyclic cubic
+16 37 three-point lines, exact determinant count
+17 40 three-point lines, cyclic cubic
+18 46 three-point lines, cyclic cubic
+19 52 three-point lines, exact determinant count
+20 57 three-point lines, cyclic cubic

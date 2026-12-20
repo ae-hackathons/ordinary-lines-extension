@@ -1,0 +1,19 @@
+Exclude.fifteen_sweep {m : ℕ} {p : Exclude.Row} {costs : List ℕ} (lo : 3 ≤ m) (hi : m < 15)
+  (size : List.length p = 15 - m) (distinct : List.Nodup p) (stages : costs.length = m)
+  (h : Exclude.Trace m p (List.reverse p) costs (Exclude.pairs (List.length p))) : 9 ≤ costs.sum
+Ordinary.fifteen_upper : Ordinary.Attained 15 9
+Ordinary.seventeen_upper : Ordinary.Attained 17 12
+Ordinary.forty_unrealizable :
+  Sweep.supplied.length = 40 ∧
+    ∀ r ∈ Sweep.supplied, ∀ (P : ℕ → Ordinary.Point), ¬Ordinary.Realizes P (Sweep.incidence r.m r.steps)
+Ordinary.minimum15_given_encoding (bridge : Ordinary.Encodes15) : Ordinary.Lower 15 9 ∧ Ordinary.Attained 15 9
+Ordinary.minimum17_given_coverage (bridge : Ordinary.Covers17) : Ordinary.Lower 17 12 ∧ Ordinary.Attained 17 12
+'Exclude.fifteen_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordinary.fifteen_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordinary.seventeen_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordinary.forty_unrealizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordinary.Frame.tie_iff_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordinary.Frame.event_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordinary.Frame.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordinary.minimum15_given_encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordinary.minimum17_given_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

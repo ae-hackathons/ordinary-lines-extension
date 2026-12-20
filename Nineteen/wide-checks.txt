@@ -1,0 +1,12 @@
+C3 Desargues 498
+C3 Pappus 934
+C4 Pappus 32
+M4 Desargues 8
+M4 Pappus 876
+M5 Pappus 12
+M6 Pappus 3
+M9 decagon 1
+T20 Pappus 148
+T20 identity A (degree <= 12) 72
+T20 identity B (degree <= 24) 76
+Checked 2660 words. Every non-decagon word is impossible.

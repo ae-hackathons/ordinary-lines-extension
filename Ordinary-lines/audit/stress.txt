@@ -1,0 +1,22 @@
+profiles 15 [(7, 123), (8, 167)]
+profiles 17 [(8, 611), (9, 707)]
+rotation 5 8 vectors 1287 some starts fail 1255 one valid start 680
+rotation 5 9 vectors 2002 some starts fail 1970 one valid start 990
+rotation 6 11 vectors 12376 some starts fail 12312 one valid start 6006
+rotation 7 11 vectors 31824 some starts fail 31696 one valid start 16744
+rotation 8 11 vectors 75582 some starts fail 75326 one valid start 42032
+rotation 7 9 vectors 11440 some starts fail 11312 one valid start 6594
+rotation 8 12 vectors 125970 some starts fail 125714 one valid start 57760
+octagon 15 roots [439, 570] histogram {2: 9, 3: 25, 7: 1}
+octagon 17 roots [439, 570] histogram {2: 12, 3: 24, 4: 4, 8: 1}
+charts 7913
+marks with multiple ties 2624
+marks with no tie 11384
+point sets 3794
+seams 53492
+unmarked with multiple ties 5526
+target charts 960
+target marks with multiple ties 3119
+target marks with no tie 1797
+target seams 15501
+target unmarked with multiple ties 5905

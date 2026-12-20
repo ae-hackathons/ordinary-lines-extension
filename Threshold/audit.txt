@@ -1,0 +1,5 @@
+N m budget terminal_words
+17 8 12 129
+17 7 12 0
+21 9 15 0
+25 11 18 0

@@ -1,0 +1,6 @@
+O4 Pappus 32
+O5 Pappus 8
+T3 Desargues 498
+T3 Pappus 934
+All 1472 candidate words have a checked geometric contradiction.
+Replayed both positive controls (21 and 2 words).

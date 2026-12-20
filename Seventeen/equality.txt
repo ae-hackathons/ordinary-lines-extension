@@ -1,0 +1,14 @@
+A4 Pappus 48
+A5 plastic 2
+A7 regular 8-gon 1
+B8 regular 8-gon 1
+D9 regular 9-gon 2
+E5 Desargues 8
+E5 Pappus 982
+E6 Pappus 4
+E8 Pappus 16
+E8 mixed sums (impossible) 2
+E8 octagon with center 1
+E8 regular 9-gon 2
+X10 regular 10-gon 1
+All cases accounted for. Plastic model has 9 doubles, 22 triples, 3 quintuples.
