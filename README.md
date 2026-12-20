@@ -1,10 +1,14 @@
 # Ordinary Lines Extension
 
-Place 19 dots on a sheet of paper, without putting them all on one line. Count every straight line that passes through **exactly two** dots. How low can you go?
+![How small can we go? Two smiling dots balance on an ordinary line.](cover.png)
 
-**Our proposed answer is 12, with just one arrangement up to perspective.** At 17 dots the answer is also 12, but two different arrangements tie. [Ben Green and Terence Tao](https://arxiv.org/abs/1208.4714) classified the winners for sufficiently large sets. Their paper gives the 19-dot example. The challenge here is ruling out anything better and every other tie at this small size.
+[Ben Green and Terence Tao](https://arxiv.org/abs/1208.4714) showed how to arrange sufficiently many dots in the plane to minimize the number of lines through **exactly two** dots, assuming the dots don’t all lie on one line. How far down does their classification hold?
 
-[Read the 19-point proof](Nineteen/paper.md) · [Reproduce the search](Nineteen/README.md) · [Hackathon project](https://www.agencyhackathon.com/h/math-hackathon/p/cmxtlngcf007omo328rplku44)
+**Our proposed extension reaches 16 dots when enough dots line up.** For every size from 16 onward, the argument covers arrangements with at least half the dots (rounded down) minus three on one line. For even sizes, half minus six suffices. Whether the classification always holds from 16 onward remains open.
+
+We also propose complete classifications for **15–20 and 22 dots**. At 19 dots, the proposed minimum is 12, with just one winning arrangement up to perspective. At 17 dots, two different arrangements tie at 12.
+
+[General extension](Shorter/paper.md) · [19-point proof](Nineteen/paper.md) · [Reproduce the search](Nineteen/README.md) · [Hackathon project](https://www.agencyhackathon.com/h/math-hackathon/p/cmxtlngcf007omo328rplku44)
 
 ## How the search works
 
